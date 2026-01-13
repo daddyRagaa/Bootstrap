@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Grid Page</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light navbar-light flex-nowrap">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/2ca4e7c0-7486-44a6-81e4-e73749d98f6f.__CR0,0,600,180_PT0_SX600_V1___.jpg"
+           class="img-fluid"
+           style="max-height:50px;">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <form class="d-flex mx-auto col-12 col-lg-6">
+        <input class="form-control" type="search" placeholder="Search Products, Categories and More">
+      </form>
+
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item me-3">
+          <button class="btn btn-dark">Login</button>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <img height="35" src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png">
+          </a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div class="container-fluid p-0">
+  <div id="carouselExampleFade" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://naturaltein.in/cdn/shop/files/indian_finest_banner_copy.webp?v=1755173417&width=1920"
+             class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="https://naturaltein.in/cdn/shop/files/max_flavour_final_BANNER_PC_copy_2.webp?v=1750234720&width=1920"
+             class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="https://naturaltein.in/cdn/shop/files/milind_soman_isoboost_banner_1_1.webp?v=1755156686&width=1920"
+             class="d-block w-100">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+<!-- BEST SELLERS -->
+<div class="container mt-5">
+  <h2 class="Most_popular text-center fw-bold">BEST SELLERS</h2>
+
+  <div class="row mt-4 g-4">
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="box">
+        <img src="https://naturaltein.in/cdn/shop/files/Isoboost_Chocolate_Front.webp?v=1761303462&width=400"
+             class="img-fluid">
+        <div class="dropdown mt-3">
+          <button class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+            Chocolate Hazelnut
+          </button>
+          <ul class="dropdown-menu w-100">
+            <li><a class="dropdown-item active" href="#">Chocolate Hazelnut</a></li>
+            <li><a class="dropdown-item" href="#">Max Coffee</a></li>
+            <li><a class="dropdown-item" href="#">Pista Kulfi</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="box">
+        <img src="https://naturaltein.in/cdn/shop/files/Omega_3_Triple_Strength_3060_Softgels_-30-tab-1.webp?v=1754479409&width=400"
+             class="img-fluid">
+        <div class="product_name">
+          <div class="text">Omega 3 Triple Strength</div>
+          <div class="product_description">
+            Premium Triglyceride Form, Glyphosate residue free
+          </div>
+        </div>
+        <div class="dropdown mt-3">
+          <button class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+            1 Box (30 Softgels)
+          </button>
+          <ul class="dropdown-menu w-100">
+            <li><a class="dropdown-item active" href="#">1 Box (30)</a></li>
+            <li><a class="dropdown-item" href="#">1 Box (60)</a></li>
+            <li><a class="dropdown-item" href="#">2 Boxes</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="box">
+        <img src="https://naturaltein.in/cdn/shop/files/Front_image_1c783c16-ec16-4ffc-823e-3c3424f5289d.webp?v=1765037485&width=400"
+             class="img-fluid">
+        <div class="product_name">
+          <div class="text">Magnesium Glycinate</div>
+          <div class="product_description">
+            High absorption formula for sleep & muscle health
+          </div>
+        </div>
+        <div class="dropdown mt-3">
+          <button class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+            1 Box (30 Tablets)
+          </button>
+          <ul class="dropdown-menu w-100">
+            <li><a class="dropdown-item active" href="#">30 Tablets</a></li>
+            <li><a class="dropdown-item" href="#">60 Tablets</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="box">
+        <img src="https://naturaltein.in/cdn/shop/files/Creatine-1.webp?v=1749103737&width=400"
+             class="img-fluid">
+        <div class="product_name">
+          <div class="text">Creatine Monohydrate</div>
+          <div class="product_description">
+            Certified by Cologne List
+          </div>
+        </div>
+        <div class="dropdown mt-3">
+          <button class="btn btn-primary dropdown-toggle w-100" data-bs-toggle="dropdown">
+            Unflavoured
+          </button>
+          <ul class="dropdown-menu w-100">
+            <li><a class="dropdown-item active" href="#">Unflavoured</a></li>
+            <li><a class="dropdown-item" href="#">Blueberry</a></li>
+            <li><a class="dropdown-item" href="#">Watermelon</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid mt-5 p-0">
+  <img src="https://naturaltein.in/cdn/shop/files/100_trust.webp?v=1755173852&width=1846"
+       class="img-fluid w-100">
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

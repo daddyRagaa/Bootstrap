@@ -1,0 +1,216 @@
+ /* .container{
+    background-color: aqua;
+}
+
+.row{
+     background-color: rgb(0, 255, 221); 
+    align-items: center;
+    height: 100px;
+    
+}  */
+
+/* 
+body {
+        padding: 20px;
+        
+    }
+    .container {
+        background-color: #2626c3; */
+        /* width: 1200px;
+        height:100px;
+        border: 3px solid rgb(235, 234, 239);
+        text-align: center;
+        justify-content: center;
+        font-weight: 500; */
+
+    /* } */
+        /* .grid-item {
+            background-color: #6462e7;
+            border: 3px solid rgb(235, 234, 239);
+            padding: 15px;
+            text-align: center;
+            min-height: 60px;
+            /* display: flex; */
+            /* align-items: center;
+            justify-content: center;
+            font-weight: 500;
+            color: #333;
+        } */ 
+        /* .row {
+            
+            height: 100px;
+             text-align: center;
+        justify-content: center;
+        font-weight: 500;
+        
+        } */
+
+       
+        /* #bb{
+            height: 17px;
+        }
+        #ccc{
+           width: 600px; 
+        }
+         #bcb{
+            height: 40px;
+            margin-top: 10px;
+            margin-right: 20px;
+         }
+
+        #abc img{
+            height: 30px;
+            margin-top: 10px;
+            
+        }
+
+        #bbc img{
+            height: 40px;
+        }
+
+        .navbar-brand img {
+            height: 70px;
+            
+        }
+        .Most_popular {
+                   color: black;
+            font-size: 30px;
+            font-weight: 150;
+            text-transform: uppercase;
+            line-height:normal;
+         letter-spacing: 0;
+            margin: 0;
+            font-family: Rajdhani !important;
+            padding-top: 40px;
+            
+        }
+        .Most_popular{
+           padding: 30px 10px 20px 0px;
+            text-align: center;
+            background-color: black ;
+            color: white;
+        }
+
+        .product_name {
+            text-align: center;
+            padding-top: 10px;
+            font-weight: 450;
+            font-size: large;
+        }
+
+        .product_description {
+            text-align: center;
+            padding-top: 10px;
+            font-weight: 350;
+            font-size: medium;
+            color: grey;
+        }
+        .dropdown-menu{
+            font-size: 15px;
+           
+            padding-top: 10px;
+        }
+
+        .box{
+            margin-top: 40px;
+            margin-bottom: 100px;
+            background-color: rgb(240, 240, 240);    
+            padding-bottom: 25px;
+            }
+
+        
+.btn.btn-primary.dropdown-toggle{
+    font-size: 15px;
+    padding-top: 10px;
+    background-color: white;
+    color: black;
+    border: 2px solid #86909c;
+    margin-left: 60px;
+}
+
+
+ */
+
+     body {
+        overflow-x: hidden;
+     }    
+
+    .Most_popular {
+      font-size: 30px;
+      font-weight: 500;
+      text-transform: uppercase;
+      padding-top: 40px;
+    }
+
+    .box {
+      border: 1px solid #ddd;
+      padding: 15px;
+      height: 100%;
+    }
+
+    .product_name .text {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .product_description {
+      font-size: 14px;
+      color: #555;
+    }
+  
+    
+
+    .footer {
+    background-color:#ECBB31;
+    color: white;
+    
+    }
+  
+   #abc{
+    font-size: 12px;
+   }
+
+    /* Small Mobile Devices (up to 320px) */
+@media screen and (max-width: 320px) {
+
+}
+
+/* Medium Mobile Devices (321px to 480px) */
+@media screen and (min-width: 321px) and (max-width: 480px)  {
+
+}
+
+/* Large Mobile Devices (481px to 767px) */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+
+}
+
+/* Small Tablets (768px to 1024px) */
+@media screen and (min-width: 765px) and (max-width: 1024px)  {
+
+}
+
+/* Large Tablets (1025px to 1280px) */
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+
+}
+
+/* Small Laptops (11 to 13 inches) */
+@media screen and (min-width: 1281px) and (max-width: 1366px) {
+
+}
+
+/* Medium Laptops (14 to 15 inches) */
+@media screen and (min-width: 1367px) and (max-width: 1600px)  {
+
+}
+
+/* Large Laptops (16 to 17 inches) */
+@media screen and (min-width: 1601px) and (max-width: 1920px) {
+
+}
+
+/* Extra Large Screens (18 inches and above) */
+@media screen and (min-width: 1921px) {
+    
+}
